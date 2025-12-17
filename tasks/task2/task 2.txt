@@ -1,0 +1,10 @@
+
+remove punctuation
+capitalize first,
+new line remove
+space remove
+char count
+
+Make a analyse api that will do all these task as per user requirement ,
+If the user checks , then that task will be happen from above tasks , if the user choose any two that will also happen if the user can choose multiple option at a time.
+ 

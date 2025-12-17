@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the text analyser</h1>
+    </header>
+    <form action="/analyze" method="get">
+        {% csrf_token %}
+        <textarea style="width: 90%; height: 150px;" name="text" id="text" cols="30" rows="10" placeholder="Enter your text here..."></textarea>
+        <br>
+        <input type="checkbox" name="removepunc" id="removepunc"> Remove Punctuation
+        <input type="checkbox" name="fullcaps" id="fullcaps"> Convert to UPPERCASE
+        <input type="checkbox" name="newlineremover" id="newlineremover"> Remove New Lines
+        <input type="checkbox" name="extraspaceremover" id="extraspaceremover"> Remove Extra Spaces
+        <input type="checkbox" name="charcount" id="charcount"> Character Count
+        <br><button type="submit">Analyze Text</button>
+    </form>   
+     
+    <main>
+        {% comment %} access parameters from views{% endcomment %}
+        hey {{ name }} from {{ location }}
+    </main>
+</body>
+</html>

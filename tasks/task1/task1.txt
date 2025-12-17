@@ -1,0 +1,1 @@
+navigation to youtube.com , google.com from views.py

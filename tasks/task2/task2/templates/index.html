@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2</title>
+</head>
+<body>
+    <h1>Welcome to analyse the text</h1>
+    <form action="/analyze" method="get">
+        <textarea style="width: 100%; height: 150px;" name="text" rows="10" cols="30"></textarea><br>
+        <input type="checkbox" name="removepunc">Remove Punctuation<br>
+        <input type="checkbox" name="fullcaps">Convert to Uppercase<br>
+        <input type="checkbox" name="newlineremover">Remove New Lines<br>
+        <input type="checkbox" name="extraspaceremover">Remove Extra Spaces<br>
+        <input type="checkbox" name="charcount">Character Count<br>
+        <input type="submit" value="Analyze Text">
+    </form>
+</body>
+</html>
